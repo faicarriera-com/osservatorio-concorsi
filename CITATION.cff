@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Se usi questi dati, cita la fonte con un link a https://faicarriera.com/osservatorio-concorsi"
+type: dataset
+title: "Osservatorio concorsi — dati aperti sui concorsi pubblici italiani"
+authors:
+  - name: "FaiCarriera"
+    website: "https://faicarriera.com"
+url: "https://faicarriera.com/osservatorio-concorsi"
+repository-code: "https://github.com/faicarriera-com/osservatorio-concorsi"
+license: CC-BY-4.0
+keywords:
+  - concorsi pubblici
+  - pubblica amministrazione
+  - open data
+  - Italia
